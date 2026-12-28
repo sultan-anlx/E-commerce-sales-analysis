@@ -291,9 +291,3 @@ The project reflects an analytical approach that prioritises **data reliability,
 ## Project Status
 
 Completed: Data cleaning, anomaly investigation, exploratory analysis, reporting, and dashboard development.
-
-## Author
-
-**Data Analyst | Economics Graduate | Accounting & Finance Background**
-
-Interested in using data to investigate business problems, understand performance, identify operational inefficiencies, and support better decision-making.
