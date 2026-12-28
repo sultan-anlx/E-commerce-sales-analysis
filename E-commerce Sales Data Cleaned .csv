@@ -55,7 +55,7 @@ ID,Customer_Name,Order_ID,Order_Date,Product,Category,Quantity,Price,Payment_Met
 153,Customer_153,ORD-29721,16/07/2025,Yoga Mat,Sports,4,278.9,Cash on Delivery,Processing,1115.6,1115.6,,
 154,Customer_154,ORD-95990,21/02/2025,Blender,Home,5,789.64,Cash on Delivery,Cancelled,3948.2,3948.2,,
 155,Customer_155,ORD-20182,01/05/2025,Shoes,Clothing,1,40.95,PayPal,Returned,40.95,40.95,,
-156,Customer_156,ORD-34679,28/11/2024,Jeans,Clothing,2,,Bank Transfer,Shipped,,,,"Price left blank: only two comparable Jeans orders, with a wide range (101.19–741.63)."
+156,Customer_156,ORD-34679,28/11/2024,Jeans,Clothing,2,,Bank Transfer,Shipped,,,,"Price left blank: only two comparable Jeans orders, with a wide range (101.19â€“741.63)."
 157,Customer_157,ORD-34407,06/11/2025,Jacket,Clothing,4,275.1,Bank Transfer,Processing,1100.4,1100.4,,
 158,Customer_158,ORD-35817,05/04/2025,Smartwatch,Electronics,1,933.58,Cash on Delivery,Shipped,933.58,933.58,,
 159,Customer_159,ORD-98162,28/07/2025,Microwave,Home,3,163.16,PayPal,Shipped,489.48,489.48,,
